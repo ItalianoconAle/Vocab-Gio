@@ -671,21 +671,15 @@ syncMobileInstructionVisibility();
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('service-worker.js').catch((error) => {
-      console.error('Service worker registration failed:', error);
-    });
+    navigator.serviceWorker.register('./service-worker.js', { updateViaCache: 'none' })
+      .then((reg) => {
+        reg.update();
+        console.log('Service Worker registered!');
+      })
+      .catch((error) => {
+        console.error('Service worker registration failed:', error);
+      });
   });
 }
 
 renderCard();
-
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./service-worker.js')
-      .then(reg => {
-        // Check for updates automatically in the background
-        reg.update();
-        console.log('Service Worker registered!');
-      });
-  });
-} 
