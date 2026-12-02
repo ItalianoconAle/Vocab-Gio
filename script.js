@@ -56,7 +56,6 @@ const decks = {
    unit2: [
     { question: 'il cane', answer: 'dog' },
     { question: 'il gatto', answer: 'cat' },
-    { question: 'la papera', answer: 'duck' },
     { question: 'la mucca', answer: 'cow' },
     { question: 'il maiale', answer: 'pig' },
     { question: 'la papera', answer: 'duck' },
