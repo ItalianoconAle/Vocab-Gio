@@ -15,8 +15,6 @@ const decks = {
     { question: 'voi', answer: 'you (plural)' },
     { question: 'loro', answer: 'they' },
     { question: 'Lei', answer: 'you (formal)' },
-    { question: 'il latte', answer: 'milk' },
-    { question: 'il succo di frutta', answer: 'fruit juice' },
     { question: 'l\'acqua', answer: 'water' },
     { question: 'il libro', answer: 'book' },
     { question: 'il pennarello', answer: 'marker' },
@@ -29,15 +27,12 @@ const decks = {
     { question: 'l\'aula', answer: 'classroom' },
     { question: 'il balcone', answer: 'balcony' },
     { question: 'cosa vuoi?', answer: 'what do you want?' },
-    { question: 'vuoi del latte?', answer: 'do you want some milk?' },
     { question: 'vuoi leggere?', answer: 'do you want to read?' },
     { question: 'vuoi disegnare?', answer: 'do you want to draw?' },
     { question: 'vuoi dormire?', answer: 'do you want to sleep?' },
     { question: 'vuoi mangiare?', answer: 'do you want to eat?' },
     { question: 'vuoi qualcosa da mangiare?', answer: 'do you want something to eat?' },
     { question: 'vuoi qualcosa da bere?', answer: 'do you want something to drink?' },
-    { question: 'non c\'è più...', answer: 'there is no more...' },
-    { question: 'non c\'è più latte', answer: 'there is no more milk.' },
     { question: 'fuori', answer: 'outside' },
     { question: 'vuoi andare fuori?', answer: 'do you want to go outside?' },
     { question: 'hai fame?', answer: 'are you hungry?' },
@@ -159,6 +154,46 @@ const decks = {
     { question: 'come ti senti?', answer: 'how do you feel?' },
     { question: 'mi sento bene', answer: 'I feel fine; I feel well' },
     { question: 'mi sento male', answer: 'I feel bad; I feel sick' },
+],
+       unit6: [
+    { question: 'il latte', answer: 'milk' },
+    { question: 'il succo di frutta', answer: 'fruit juice' },
+    { question: 'l\'acqua', answer: 'water' },
+    { question: 'la mela', answer: 'apple' },
+    { question: 'la banana', answer: 'banana' },
+    { question: 'la pera', answer: 'pear' },
+    { question: 'le fragole', answer: 'strawberries' },
+    { question: 'il melone', answer: 'melon' },
+    { question: 'le ciliegie', answer: 'cherries' },
+    { question: 'i mirtilli', answer: 'blueberries' },
+    { question: 'l\'ananas', answer: 'pineapple' },
+    { question: 'i fagioli', answer: 'beans' },
+    { question: 'i piselli', answer: 'peas' },
+    { question: 'la carota', answer: 'carrot' },
+    { question: 'la patata', answer: 'potato' },
+    { question: 'le patate dolci', answer: 'sweet potatoes' },
+    { question: 'il pomodoro', answer: 'tomato' },
+    { question: 'la lattuga', answer: 'lettuce' },
+    { question: 'il granturco', answer: 'corn' },
+    { question: 'il formaggio', answer: 'cheese' },
+    { question: 'la carne', answer: 'meat' },
+    { question: 'il pollo', answer: 'chicken' },
+    { question: 'il pesce', answer: 'fish' },
+    { question: 'i frutti di mare', answer: 'seafood' },
+    { question: 'il panino', answer: 'sandwich (on a roll)' },
+    { question: 'il tramezzino', answer: 'sandwich (on sliced bread)' },
+    { question: 'il biscotto', answer: 'cookie' },
+    { question: 'la torta', answer: 'cake' },
+    { question: 'la merenda', answer: 'snack' },
+    { question: 'vuoi del latte?', answer: 'do you want some milk?' },
+    { question: 'vuoi della frutta?', answer: 'do you want some fruit?' },
+    { question: 'più', answer: 'more' },
+    { question: 'vuoi più pasta', answer: 'do you want more pasta?' },
+    { question: 'No, non voglio la pasta.', answer: 'No. I don\'t want pasta.' },
+    { question: 'non c\'è più...', answer: 'there is no more...' },
+    { question: 'non c\'è più latte', answer: 'there is no more milk.' },
+    { question: 'non ci sono più...', answer: 'there are no more...' },
+    { question: 'non ci sono più banane.', answer: 'there are no more bananas.' },
 ]
 };
 
@@ -168,6 +203,7 @@ const deckLabelMap = {
   unit3: 'Sport e giocattoli',
   unit4: 'Natura e Ambiente',
   unit5: 'Parti del corpo',
+  unit5: 'Cibo',
 };
 
 const cardBtn = document.getElementById('cardBtn');
@@ -265,7 +301,7 @@ if (speakerBtn) {
 function getCurrentDeck() {
   if (currentDeck === 'marked') {
     // Combine all decks and filter down to only the ones the user starred
-    const allCards = [...decks.unit1,...decks.unit2,...decks.unit3,...decks.unit4,...decks.unit5,];
+    const allCards = [...decks.unit1,...decks.unit2,...decks.unit3,...decks.unit4,...decks.unit5,...decks.unit6,];
     return allCards.filter(card => markedCards.includes(card.question));
   }
   return decks[currentDeck] || decks.unit1;
