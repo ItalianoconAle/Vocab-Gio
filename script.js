@@ -90,7 +90,7 @@ const decks = {
     { question: 'basket', answer: 'basketball' },
      { question: 'la palla da calcio', answer: 'soccer ball' },
     { question: 'il pallone da basket', answer: 'basketball (ball)' },
-    { question: 'il pallone (da football)', answer: 'football (ball)' },
+    { question: 'il pallone da football', answer: 'football (ball)' },
     { question: 'la palla da baseball', answer: 'baseball (ball)' },
     { question: 'la mazza da baseball', answer: 'baseball bat' },
     { question: 'il guantone da baseball', answer: 'baseball glove' },
