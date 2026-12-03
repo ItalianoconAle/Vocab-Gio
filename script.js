@@ -188,7 +188,7 @@ const decks = {
     { question: 'vuoi del latte?', answer: 'do you want some milk?' },
     { question: 'vuoi della frutta?', answer: 'do you want some fruit?' },
     { question: 'più', answer: 'more' },
-    { question: 'vuoi più pasta', answer: 'do you want more pasta?' },
+    { question: 'vuoi più pasta?', answer: 'do you want more pasta?' },
     { question: 'No, non voglio la pasta.', answer: 'No. I don\'t want pasta.' },
     { question: 'non c\'è più...', answer: 'there is no more...' },
     { question: 'non c\'è più latte', answer: 'there is no more milk.' },
