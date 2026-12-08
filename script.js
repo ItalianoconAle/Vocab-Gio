@@ -177,7 +177,7 @@ const decks = {
     { question: 'il formaggio', answer: 'cheese' },
     { question: 'la carne', answer: 'meat' },
     { question: 'il manzo', answer: 'beef' },
-    { question: 'il pollo', answer: 'chicken' },'
+    { question: 'il pollo', answer: 'chicken' },
     { question: 'il tacchino', answer: 'turkey' },
     { question: 'il pesce', answer: 'fish' },
     { question: 'i frutti di mare', answer: 'seafood' },
@@ -213,7 +213,7 @@ const decks = {
     { question: 'quattordici', answer: '14' },
     { question: 'quindici', answer: '15' },
     { question: 'sedici', answer: '16' },
-    { question: 'diciasette', answer: '17' },
+    { question: 'diciassette', answer: '17' },
     { question: 'diciotto', answer: '18' },
     { question: 'diciannove', answer: '19' },
     { question: 'venti', answer: '20' },
@@ -325,7 +325,7 @@ if (speakerBtn) {
 function getCurrentDeck() {
   if (currentDeck === 'marked') {
     // Combine all decks and filter down to only the ones the user starred
-    const allCards = [...decks.unit1,...decks.unit2,...decks.unit3,...decks.unit4,...decks.unit5,...decks.unit6, ...decks.unit7,];
+    const allCards = [...decks.unit1,...decks.unit2,...decks.unit3,...decks.unit4,...decks.unit5,...decks.unit6,...decks.unit7,];
     return allCards.filter(card => markedCards.includes(card.question));
   }
   return decks[currentDeck] || decks.unit1;
