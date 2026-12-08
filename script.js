@@ -176,7 +176,9 @@ const decks = {
     { question: 'il granturco', answer: 'corn' },
     { question: 'il formaggio', answer: 'cheese' },
     { question: 'la carne', answer: 'meat' },
-    { question: 'il pollo', answer: 'chicken' },
+    { question: 'il manzo', answer: 'beef' },
+    { question: 'il pollo', answer: 'chicken' },'
+    { question: 'il tacchino', answer: 'turkey' },
     { question: 'il pesce', answer: 'fish' },
     { question: 'i frutti di mare', answer: 'seafood' },
     { question: 'il panino', answer: 'sandwich (on a roll)' },
@@ -193,6 +195,28 @@ const decks = {
     { question: 'non c\'è più latte', answer: 'there is no more milk.' },
     { question: 'non ci sono più...', answer: 'there are no more...' },
     { question: 'non ci sono più banane.', answer: 'there are no more bananas.' },
+],
+         unit7: [
+    { question: 'uno', answer: '1' },
+    { question: 'due', answer: '2' },
+    { question: 'tre', answer: '3' },
+    { question: 'quattro', answer: '4' },
+    { question: 'cinque', answer: '5' },
+    { question: 'sei', answer: '6' },
+    { question: 'sette', answer: '7' },
+    { question: 'otto', answer: '8' },
+    { question: 'nove', answer: '9' },
+    { question: 'dieci', answer: '10' },
+    { question: 'undici', answer: '11' },
+    { question: 'dodici', answer: '12' },
+    { question: 'tredici', answer: '13' },
+    { question: 'quattordici', answer: '14' },
+    { question: 'quindici', answer: '15' },
+    { question: 'sedici', answer: '16' },
+    { question: 'diciasette', answer: '17' },
+    { question: 'diciotto', answer: '18' },
+    { question: 'diciannove', answer: '19' },
+    { question: 'venti', answer: '20' },
 ]
 };
 
@@ -202,7 +226,8 @@ const deckLabelMap = {
   unit3: 'Sport e giocattoli',
   unit4: 'Natura e Ambiente',
   unit5: 'Parti del corpo',
-  unit5: 'Cibo',
+  unit6: 'Cibo',
+  unit7: 'Numbers',
 };
 
 const cardBtn = document.getElementById('cardBtn');
@@ -300,7 +325,7 @@ if (speakerBtn) {
 function getCurrentDeck() {
   if (currentDeck === 'marked') {
     // Combine all decks and filter down to only the ones the user starred
-    const allCards = [...decks.unit1,...decks.unit2,...decks.unit3,...decks.unit4,...decks.unit5,...decks.unit6,];
+    const allCards = [...decks.unit1,...decks.unit2,...decks.unit3,...decks.unit4,...decks.unit5,...decks.unit6, ...decks.unit7,];
     return allCards.filter(card => markedCards.includes(card.question));
   }
   return decks[currentDeck] || decks.unit1;
